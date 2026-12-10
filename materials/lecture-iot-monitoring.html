@@ -1,0 +1,6 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IoT и облачный мониторинг в ThingSpeak · EduCloud</title><link rel="stylesheet" href="../style.css"></head><body>
+<div class="top"><div class="in"><div class="logo">Edu<span>Cloud</span></div><nav><a href="../index.html">Главная</a><a href="../index.html#materials">Материалы</a><a href="../guide.html">Инструкция</a></nav></div></div>
+<article class="doc"><span class="tag">Лекция</span><h1>IoT и облачный мониторинг в ThingSpeak</h1>
+<h2>Канал и поля</h2><p>Канал ThingSpeak хранит до 8 полей (field1 ... field8). Каждая запись получает номер и время. Бесплатный аккаунт принимает запись не чаще 1 раза в 15 секунд.</p><h2>Запись данных</h2><p>HTTP-запрос <code>POST https://api.thingspeak.com/update</code> с параметрами <code>api_key</code> и <code>field1..field8</code>. Ответ: номер записи или 0, если лимит превышен.</p><h2>Пример из EduCloud</h2><p>Портал раз в минуту считает метрики активности студентов (входы, скачивания, средний балл и др.) и отправляет их в канал. На странице канала строятся графики в реальном времени, их можно встроить на любой сайт через iframe.</p>
+<p><a href="../index.html#materials">← ко всем материалам</a></p></article></body></html>
